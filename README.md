@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.linkedin.com/in/ishaanrajani"><img width="100%" src="./art/hero.svg" alt="Ishaan Rajani. AI and full-stack developer."/></a>
+<a href="https://www.linkedin.com/in/ishaanrajani"><img width="100%" src="./img/hero.svg" alt="Ishaan Rajani. AI and full-stack developer."/></a>
 
 <br/>
 
@@ -20,33 +20,33 @@ good_at:   CRMs, internal tools, workflow automation
 
 <br/>
 
-<img width="100%" src="./art/h-builds.svg" alt="Builds"/>
+<img width="100%" src="./img/h-builds.svg" alt="Builds"/>
 
 <div align="center">
 
-<a href="https://decible-six.vercel.app"><img width="400" src="./art/p-decibel.svg" alt="Decibel: a pro-audio catalogue built straight from live warehouse stock"/></a>
-<a href="https://eco-learn-gamified.vercel.app"><img width="400" src="./art/p-ecolearn.svg" alt="EcoLearn: environmental lessons turned into quizzes, points and badges"/></a>
-<a href="https://github.com/Ishaan-Rajani/Email-Breach-Checker-"><img width="400" src="./art/p-breach.svg" alt="Breach Checker: see which data leaks an email was in and how risky that is"/></a>
-<a href="https://github.com/Ishaan-Rajani/Scholarship-Management-System"><img width="400" src="./art/p-scholarship.svg" alt="Scholarships: students apply and track online, admins review and approve"/></a>
+<a href="https://decible-six.vercel.app"><img width="400" src="./img/p-decibel.svg" alt="Decibel: a pro-audio catalogue built straight from live warehouse stock"/></a>
+<a href="https://eco-learn-gamified.vercel.app"><img width="400" src="./img/p-ecolearn.svg" alt="EcoLearn: environmental lessons turned into quizzes, points and badges"/></a>
+<a href="https://github.com/Ishaan-Rajani/Email-Breach-Checker-"><img width="400" src="./img/p-breach.svg" alt="Breach Checker: see which data leaks an email was in and how risky that is"/></a>
+<a href="https://github.com/Ishaan-Rajani/Scholarship-Management-System"><img width="400" src="./img/p-scholarship.svg" alt="Scholarships: students apply and track online, admins review and approve"/></a>
 
 </div>
 
 <br/>
 
-<img width="100%" src="./art/h-business.svg" alt="Business software"/>
+<img width="100%" src="./img/h-business.svg" alt="Business software"/>
 
 <div align="center">
 
-<img width="400" src="./art/p-crm.svg" alt="Business CRM: a custom CRM built for an import-export company"/>
-<img width="400" src="./art/p-law.svg" alt="Law Automation: takes repetitive legal work off the team"/>
+<img width="400" src="./img/p-crm.svg" alt="Business CRM: a custom CRM built for an import-export company"/>
+<img width="400" src="./img/p-law.svg" alt="Law Automation: takes repetitive legal work off the team"/>
 
 </div>
 
 <br/>
 
-<img width="100%" src="./art/h-stack.svg" alt="Stack"/>
+<img width="100%" src="./img/h-stack.svg" alt="Stack"/>
 
-<img width="100%" src="./art/stack.svg" alt="My stack: interface, logic and data"/>
+<img width="100%" src="./img/stack.svg" alt="My stack: interface, logic and data"/>
 
 **Interface** &nbsp; React, Next.js, TypeScript, JavaScript, Tailwind, Flutter<br/>
 **Logic** &nbsp; Node.js, Python, FastAPI, API integrations<br/>
@@ -54,6 +54,6 @@ good_at:   CRMs, internal tools, workflow automation
 
 <br/>
 
-<img width="100%" src="./art/h-contact.svg" alt="Contact"/>
+<img width="100%" src="./img/h-contact.svg" alt="Contact"/>
 
-<a href="https://www.linkedin.com/in/ishaanrajani"><img width="100%" src="./art/footer.svg" alt="Still doing it by hand? Let's automate it. Message me on LinkedIn."/></a>
+<a href="https://www.linkedin.com/in/ishaanrajani"><img width="100%" src="./img/footer.svg" alt="Still doing it by hand? Let's automate it. Message me on LinkedIn."/></a>
