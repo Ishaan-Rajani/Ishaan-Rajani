@@ -4,7 +4,7 @@
 
 <br/>
 
-**[LinkedIn](https://www.linkedin.com/in/ishaanrajani)** &nbsp;&nbsp;/&nbsp;&nbsp; **[Decibel](https://decible-six.vercel.app)** &nbsp;&nbsp;/&nbsp;&nbsp; **[EcoLearn](https://eco-learn-gamified.vercel.app)** &nbsp;&nbsp;/&nbsp;&nbsp; **[All repositories](https://github.com/Ishaan-Rajani?tab=repositories)**
+**[LinkedIn](https://www.linkedin.com/in/ishaanrajani)** &nbsp;&nbsp;/&nbsp;&nbsp; **[Decibel](https://decible-six.vercel.app)** &nbsp;&nbsp;/&nbsp;&nbsp; **[Juxe](https://juxe.vercel.app)** &nbsp;&nbsp;/&nbsp;&nbsp; **[All repositories](https://github.com/Ishaan-Rajani?tab=repositories)**
 
 </div>
 
@@ -19,9 +19,9 @@ I'm **Ishaan**. I build AI-powered full-stack software that takes repetitive wor
 <div align="center">
 
 <a href="https://decible-six.vercel.app"><img width="400" src="./lines/p-decibel.svg" alt="Decibel: a pro-audio catalogue built straight from live warehouse stock"/></a>
-<a href="https://eco-learn-gamified.vercel.app"><img width="400" src="./lines/p-ecolearn.svg" alt="EcoLearn: environmental lessons turned into quizzes, points and badges"/></a>
+<a href="https://juxe.vercel.app"><img width="400" src="./lines/p-juxe.svg" alt="Juxe: the crowd requests songs live, the band gets the setlist and chords"/></a>
 <a href="https://github.com/Ishaan-Rajani/Email-Breach-Checker-"><img width="400" src="./lines/p-breach.svg" alt="Breach Checker: see which data leaks an email was in and how risky that is"/></a>
-<a href="https://github.com/Ishaan-Rajani/Scholarship-Management-System"><img width="400" src="./lines/p-scholarship.svg" alt="Scholarships: students apply and track online, admins review and approve"/></a>
+<a href="https://echonote1.vercel.app"><img width="400" src="./lines/p-echonote.svg" alt="Echonote: records the meeting, writes the transcript and sums it up"/></a>
 
 </div>
 
